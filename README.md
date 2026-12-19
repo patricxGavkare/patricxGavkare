@@ -19,7 +19,7 @@
 | Repository | Stack | Description |
 | :--- | :--- | :--- |
 | 🌌 **[ur-space](https://github.com/patricxGavkare/ur-space)** | TypeScript · Electron · React 19 | Local-first spatial second brain with infinite canvas, daily/DSA/sleep/habit analytics, Gemini AI co-pilot & 13 automated test suites. |
-| 🌱 **[EcoTrack-AI](https://github.com/patricxGavkare/EcoTrack-AI)** | Python · Scikit-learn · Flask | Personal carbon footprint predictor (`HistGradientBoostingRegressor`, $R^2 = 0.985$) with SQLite & Apple Bento UI. |
+| 🌱 **[EcoTrack-AI](https://github.com/patricxGavkare/EcoTrack-AI)** | Python · Scikit-learn · Flask | Personal carbon footprint predictor (`HistGradientBoostingRegressor`, R² = 0.985) with SQLite & Apple Bento UI. |
 | 💧 **[AquaSync](https://github.com/patricxGavkare/AquaSync)** | JavaScript · Node.js | AI-driven predictive municipal irrigation control & microclimate simulation platform. |
 | 🎨 **[apple-bento-ui-skill](https://github.com/patricxGavkare/apple-bento-ui-skill)** | CSS · JS · Agent Skill | Reusable Apple-inspired Light & Pro Dark Bento design system skill used across my apps. |
 | 🦾 **[FLEXORA](https://github.com/patricxGavkare/FLEXORA)** | JavaScript · MediaPipe | Browser-based smart prosthetic hand simulator with 5-bit digital logic & PWM modeling. |
